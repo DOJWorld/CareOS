@@ -1,4 +1,4 @@
-CAREOS demo - Build 2 (care plans + workforce + design polish)
+CAREOS demo - Build 3 (finance, resident portal, clinical background, role-card sign-in)
 Built by The Forge. Synthetic data only.
-Open index.html in a browser, or drag the folder onto Netlify Drop to host it.
+Open index.html in a browser, or drag the folder onto Netlify Drop.
 Front-end demo: no backend, state resets on refresh.
